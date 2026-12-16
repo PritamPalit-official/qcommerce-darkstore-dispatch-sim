@@ -1,5 +1,7 @@
 # Bengaluru Quick-Commerce Dark-Store Catchment & Rider Dispatch Simulator
 
+**Live Streamlit App:** [https://pritampalit-official-qcommerce-darkstore-dispatch-si-app-9t22fg.streamlit.app/](https://pritampalit-official-qcommerce-darkstore-dispatch-si-app-9t22fg.streamlit.app/)
+
 Geospatial isochrone modeling and discrete-event Monte Carlo rider dispatch simulator for hyperlocal quick-commerce operations across **16 Bengaluru dark stores** and **180 ward/pincode demand centroids** (`seed=42`).
 
 ![Bengaluru Dark-Store Catchment & Cannibalization](images/bengaluru_catchment_map.png)
